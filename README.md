@@ -4,7 +4,7 @@
 
 Nexora AI is an AI-assisted productivity platform designed to help people organize their responsibilities, plan realistic days, build consistent routines, and understand how they use their time.
 
-Users stay in control of their plans: they create their own schedules, while the AI assistant analyzes those schedules and recommends improvements. **No schedule is changed without the user's approval.**
+Users stay in control of their plans: they create their own schedules, while the AI assistant analyzes those schedules and recommends improvements. 
 
 > **Project status:** In development  
 > **Development plan:** 10 weeks  
