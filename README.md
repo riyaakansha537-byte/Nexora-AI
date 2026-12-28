@@ -45,31 +45,15 @@ The following modules define the planned product scope. Features are being devel
 - View schedules in a calendar-style interface.
 - Reschedule activities and review the day's plan.
 
-### 3. AI Schedule Optimizer
 
-- Analyze task priorities, deadlines, estimated durations, and available time.
-- Detect overlapping activities and overloaded schedules.
-- Highlight missing breaks and potentially unrealistic time allocations.
-- Generate suggested schedule improvements with explanations.
-- Allow users to approve or reject suggestions individually.
-
-**User-control principle:** The AI recommends; the user decides. The original schedule must remain unchanged until the user approves a proposal.
-
-### 4. Focus Mode
+### 3. Focus Mode
 
 - Use a Pomodoro-style focus timer.
 - Configure focus and break durations.
 - Optionally link a focus session to a task.
 - Record completed focus sessions and review focus time.
 
-### 5. Habit & Routine Tracker
-
-- Create daily or weekly habits.
-- Mark habits as completed.
-- Track completion history and streaks.
-- Review consistency over time.
-
-### 6. Productivity Analytics
+### 4. Productivity Analytics
 
 - View completed, pending, and overdue tasks.
 - Track daily and weekly task completion.
