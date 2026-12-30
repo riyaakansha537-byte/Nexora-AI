@@ -8,9 +8,9 @@ import {
   CheckSquare,
   CalendarDays,
   Sparkles,
-  Timer,
   MoreHorizontal,
   UserCircle,
+  Target,
 } from "lucide-react";
 
 const navigation = [
@@ -18,11 +18,10 @@ const navigation = [
   { name: "My Tasks", path: "/tasks", icon: CheckSquare },
   { name: "Planner", path: "/planner", icon: CalendarDays },
   { name: "AI Optimizer", path: "/optimizer", icon: Sparkles },
-  { name: "Focus", path: "/focus", icon: Timer },
+  { name: "Habits & Routines", path: "/habits", icon: Target },
 ];
 
 const moreLinks = [
-  { name: "Habits & Routines", path: "/habits" },
   { name: "Analytics", path: "/analytics" },
   { name: "About", path: "/about" },
 ];
@@ -53,7 +52,7 @@ export default function Navbar() {
             </span>
           </Link>
 
-          {/* Desktop navigation */}
+          {/* Desktop Navigation */}
           <div className="hidden lg:flex items-center gap-1">
             {navigation.map((item) => {
               const Icon = item.icon;
@@ -72,7 +71,7 @@ export default function Navbar() {
               );
             })}
 
-            {/* More menu */}
+            {/* More Menu */}
             <div className="relative">
               <button
                 onClick={() => setMoreOpen(!moreOpen)}
@@ -99,7 +98,7 @@ export default function Navbar() {
             </div>
           </div>
 
-          {/* Login and mobile menu */}
+          {/* Login and Mobile Menu */}
           <div className="flex items-center gap-3">
             <Link
               to="/login"
@@ -119,7 +118,7 @@ export default function Navbar() {
           </div>
         </div>
 
-        {/* Mobile navigation */}
+        {/* Mobile Navigation */}
         {mobileOpen && (
           <div className="lg:hidden border-t border-gray-100 py-3 space-y-1">
             {navigation.map((item) => {

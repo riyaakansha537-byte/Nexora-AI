@@ -1,4 +1,8 @@
-
+import Tasks from "./pages/task";
+import Optimizer from "./pages/Optimizer";
+import Planner from "./pages/Planner";
+import Habits from "./pages/Habits";
+import Analytics from "./pages/Analytics";
 import { Routes, Route } from "react-router-dom";
 
 import Navbar from "./components/Navbar";
@@ -25,6 +29,12 @@ function App() {
         <Route path="/login" element={<Login />} />
         <Route path="/signup" element={<Signup />} />
         <Route path="/forgot-password" element={<ForgotPassword />} />
+
+        <Route path="/tasks" element={<Tasks />} />
+        <Route path="/planner" element={<Planner />} />
+        <Route path="/optimizer" element={<Optimizer />} />
+        <Route path="/habits" element={<Habits />} />
+        <Route path="/analytics" element={<Analytics />} />
       </Routes>
 
       <Footer />
